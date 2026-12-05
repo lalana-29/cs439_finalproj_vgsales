@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.13 (vgsales_app)" />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="3ea85b07-5297-450a-9456-9554406eb6bf" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 (vgsales_app)" project-jdk-type="Python SDK" />
+</project>
