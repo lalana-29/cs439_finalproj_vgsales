@@ -1,7 +1,6 @@
 # Video game sales explorer (work in progress)
 
 Python + matplotlib desktop app (Tkinter window). One tab per view, shared filters on the left.
-**Currently running on fake data** with the same columns the real merged dataset will have.
 
 ## Run it
 
@@ -21,7 +20,7 @@ app.py                 main window: filter panel + tabs
 state.py               shared filters (years, platforms, genres, sales region)
 snapshot.py            render every view to PNG without the GUI
 data/
-  generate_fake_data.py   FAKE dataset (delete once the real merge is ready)
+  merge_datasets.py       merges data from the two used kaggle datasets
   loader.py               loads data/games.csv, adds derived columns
   platforms.py            console launch years, successors, maker colors
 analysis/
@@ -39,9 +38,9 @@ Every view has two parts: `build_controls(frame)` (Tk widgets for that tab) and
 `plot(fig, df)` (pure matplotlib). `df` is already filtered by the shared filters and has a
 `sales` column for the selected region. Call `self.redraw()` after changing a setting.
 
-## Swapping in the real data
+## Data format
 
-The merge script should write `data/games.csv` with these columns:
+The merge script writes `data/games.csv` with these columns:
 
 `name, platform, year, genre, publisher, developer, na_sales, eu_sales, jp_sales,
 other_sales, global_sales, critic_score (blank if no match), release_date (YYYY-MM-DD)`
@@ -62,9 +61,10 @@ dropped for now.
   successor-launch markers
 - Expected vs actual: regression model, scatter, biggest surprises, per-game factor breakdown,
   group by publisher
+- Data merge (real `games.csv`), match-rate report
 
 **Still to do** (also listed at the top of each view file)
-- Data merge (real `games.csv`), match-rate report, decide on PC/older consoles
+- Decide on PC/older consoles
 - Move model fitting offline; check fit per genre; hidden gems should use model residuals
 - Similarity map: real 2D layout (t-SNE/UMAP), better features (developer, franchise)
 - Linking between tabs (click a game anywhere → selected everywhere)

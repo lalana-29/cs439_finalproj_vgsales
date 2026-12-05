@@ -1,0 +1,899 @@
+name,platform,year,match
+Pokemon Red/Pokemon Blue,GB,1996,none
+Pokemon Gold/Pokemon Silver,GB,1999,none
+Pokemon Diamond/Pokemon Pearl,DS,2006,none
+Super Mario Bros. 3,NES,1988,rejected
+Pokemon Ruby/Pokemon Sapphire,GBA,2002,none
+Pokemon Black/Pokemon White,DS,2010,none
+Brain Age 2: More Training in Minutes a Day,DS,2005,rejected
+Pokemon X/Pokemon Y,3DS,2013,none
+Pokemon HeartGold/Pokemon SoulSilver,DS,2009,none
+Pokemon FireRed/Pokemon LeafGreen,GBA,2004,none
+Super Mario 64,DS,2004,none
+Pokemon Black 2/Pokemon White 2,DS,2012,none
+FIFA Soccer 13,PS3,2012,fuzzy
+Super Smash Bros. for Wii U and 3DS,3DS,2014,none
+FIFA 12,PS3,2011,none
+Pokémon Crystal Version,GB,2000,none
+Super Mario World,GBA,2001,none
+Pokemon Pinball,GB,1999,none
+Super Mario Bros. 3,GBA,2003,none
+FIFA Soccer 13,X360,2012,fuzzy
+Super Mario Bros.,GB,1999,none
+Super Smash Bros. for Wii U and 3DS,WiiU,2014,none
+Pokemon Mystery Dungeon: Explorers of Time/Explorers of Darkness,DS,2007,none
+The Last of Us,PS4,2014,none
+Dragon Quest VII: Warriors of Eden,PS,2000,none
+The Elder Scrolls IV: Oblivion,X360,2006,rejected
+The Legend of Zelda: Ocarina of Time,3DS,2011,fuzzy
+FIFA 12,X360,2011,none
+FIFA Soccer 07,PS2,2006,rejected
+Professor Layton and the Diabolical Box,DS,2007,rejected
+Dragon Warrior III,NES,1988,none
+Pokémon Trading Card Game,GB,1998,rejected
+Friend Collection,DS,2009,none
+Doom II: Hell on Earth,PC,1994,none
+Professor Layton and the Unwound Future,DS,2008,rejected
+Monster Hunter X,3DS,2015,rejected
+Yokai Watch 2 Ganso/Honke,3DS,2014,none
+Baseball,NES,1983,rejected
+Personal Trainer: Cooking,DS,2006,rejected
+Dragon Warrior IV,NES,1990,none
+Epic Mickey,Wii,2010,none
+Super Mario World 2: Yoshi's Island,GBA,2002,none
+Need for Speed: Most Wanted,PS3,2012,none
+Colin McRae Rally,PS,1998,rejected
+WWE SmackDown! vs. Raw,PS2,2002,rejected
+Professor Layton and the Last Specter,DS,2009,rejected
+Monster Hunter Tri,3DS,2011,none
+Yokai Watch 2 Shinuchi,3DS,2014,none
+Super Mario Bros.: The Lost Levels,NES,1986,none
+Pac-Man: Adventures in Time,PSP,2006,none
+Ghostbusters: The Video Game (DS Version),X360,2009,none
+Dragon Warrior II,NES,1987,none
+Dragon Warrior,NES,1986,rejected
+Yu-Gi-Oh! The Duelists of the Roses,PS2,2001,rejected
+Donkey Kong Land II,GB,1996,fuzzy
+Dragon Warrior Monsters,GB,1998,none
+Yokai Watch Busters,3DS,2015,none
+Mario Bros.,NES,1983,rejected
+TOCA Touring Car Championship,PS,1997,rejected
+The Legend of Zelda: Link's Awakening DX,GB,1998,rejected
+Pro Yakyuu Family Stadium,NES,1986,none
+Donkey Kong Country,GB,2000,none
+Project Gotham Racing (JP weekly sales),XB,2002,fuzzy
+Ghostbusters: The Video Game (DS Version),PS3,2010,none
+Pokemon Mystery Dungeon: Red/Blue Rescue Team,GBA,2005,fuzzy
+Diablo III,PS3,2013,none
+Soccer,NES,1985,rejected
+Tetris DX,GB,1998,none
+The Legend of Zelda: Oracle of Ages,GB,2001,none
+Yokai Watch,3DS,2013,rejected
+Yu-Gi-Oh! Forbidden Memories,PS,1999,rejected
+Donkey Kong Country Returns,3DS,2013,fuzzy
+The Legend of Zelda: Oracle of Seasons,GB,2001,none
+GoldenEye 007 (2010),Wii,2010,none
+"Hey You, Pikachu!",N64,1998,rejected
+Disney's The Lion King,SNES,1994,none
+Kingdom Hearts,PS3,2013,none
+Diablo III,PS4,2014,none
+The Elder Scrolls Online,PS4,2015,none
+Personal Trainer: Math,DS,2007,rejected
+Dollar Dash,PS2,2005,none
+Soul Edge,PS,1996,none
+Need for Speed: Most Wanted,X360,2012,rejected
+Dragon Quest Monsters 2,GB,2001,rejected
+Pokemon Pinball: Ruby & Sapphire,GBA,2003,none
+Ni no Kuni: Wrath of the White Witch,PS3,2011,rejected
+Xevious,NES,1984,rejected
+Final Fantasy XIV: A Realm Reborn,PC,2010,none
+SNK vs. Capcom: The Match of the Millennium,PSP,2006,none
+LEGO City Undercover,3DS,2013,none
+Diablo III,X360,2013,none
+Dragon Ball Z,SNES,1993,rejected
+Hello Kitty Party,DS,2007,rejected
+Disney's DuckTales,GB,1988,rejected
+Dragon Quest VII: Warriors of Eden,3DS,2013,none
+Pro Yakyuu Family Stadium '87,NES,1987,none
+Resident Evil (Remake),GC,2002,none
+Inazuma Eleven 2,DS,2009,rejected
+Tomb Raider (2013),PS4,2014,none
+Disney's The Lion King,GEN,1994,none
+Bravely Default: Flying Fairy,3DS,2012,rejected
+Kingdom Hearts II,PS3,2014,none
+TOCA 2: Touring Cars,PS,1998,none
+SingStar '80s,PS2,2005,rejected
+The Elder Scrolls Online,XOne,2015,none
+Yokai Watch 3,3DS,2016,none
+Reel Fishing,PS,1996,rejected
+Tales of Xillia,PS3,2011,rejected
+Tetris 2 (All region sales),GB,1992,none
+Pac-Man,NES,1984,rejected
+The Magical Quest starring Mickey Mouse,SNES,1992,none
+FIFA Soccer 07,PSP,2006,rejected
+Pro Yakyuu Family Stadium '88,NES,1988,none
+Sonic the Hedgehog,PS3,2006,none
+Need for Speed: Most Wanted,PSV,2012,none
+Omerta: City of Gangsters,PS3,2011,none
+Royal Palace of White Sword and The City of Gentiles,PS2,2005,none
+Fantasy Life,3DS,2012,rejected
+Donkey Kong,NES,1983,rejected
+Final Fantasy XIV: A Realm Reborn,PS3,2013,none
+Mad Max (2015),PS4,2015,none
+"Transformers: The Game (XBox 360, PS2, PS3, Wii & PC Versions)",PS2,2007,none
+Donkey Kong Jr.,NES,1983,rejected
+Lode Runner,NES,1984,rejected
+Popeye,NES,1983,rejected
+SingStar Legends,PS2,2006,rejected
+Yakuza 2,PS2,2006,rejected
+Adventure Island,NES,1986,rejected
+Sonic the Hedgehog,X360,2006,none
+Naruto: Clash of Ninja 2,GC,2003,rejected
+Epic Mickey 2: The Power of Two,Wii,2012,none
+Bomberman,NES,1985,rejected
+Tales of Graces f,PS3,2010,rejected
+Xenoblade Chronicles,Wii,2010,rejected
+Final Fantasy Type-0,PS4,2015,fuzzy
+Fire Emblem,GBA,2003,none
+Donkey Kong Junior,2600,1981,rejected
+Star Soldier,NES,1986,rejected
+Bentley's Hackpack,GBA,2005,none
+White Knight Chronicles: International Edition,PS3,2008,rejected
+Crash City Mayhem,GBA,2004,none
+Inazuma Eleven 3,DS,2010,fuzzy
+FIFA Street,X360,2012,none
+Disney Magical World,3DS,2013,none
+Avatar: The Game,PS3,2009,none
+The Jak and Daxter Collection,PS3,2012,fuzzy
+Pokemon Card GB2: Here Comes Team GR!,GB,2001,none
+LEGO Marvel Super Heroes,3DS,2013,none
+Injustice: Gods Among Us,PS4,2013,none
+Tales of Xillia 2,PS3,2012,rejected
+Dragon Quest VIII: Journey of the Cursed King,3DS,2015,rejected
+Thief (2014),PS4,2014,none
+Final Fantasy,NES,1987,rejected
+Rogue Galaxy,PS2,2005,rejected
+Yu-Gi-Oh! Dark Duel Stories,GB,2000,rejected
+The Amazing Spider-Man (Console Version),PS3,2012,none
+Dragon Warrior III,GB,2000,none
+Final Fantasy Type-0,PSP,2011,rejected
+Professor Layton vs Phoenix Wright: Ace Attorney,3DS,2012,none
+The Walking Dead: Season One,PS3,2012,rejected
+FIFA 12,Wii,2011,none
+Avatar: The Game,X360,2009,none
+Mortal Kombat,PSV,2012,none
+ISS Pro Evolution,PS,1998,rejected
+Marvel vs. Capcom 2: New Age of Heroes,PS2,2002,none
+Final Fantasy Legend III,GB,1991,rejected
+The Amazing Spider-Man (Console Version),X360,2012,none
+The Walking Dead: Season One,X360,2012,rejected
+Yu-Gi-Oh! Dungeon Dice Monsters,GBA,2001,rejected
+Avatar: The Game,Wii,2009,none
+FIFA Soccer 13,Wii,2012,fuzzy
+Monster Hunter Tri,WiiU,2012,none
+Fear Effect,PS,1998,rejected
+Omerta: City of Gangsters,X360,2011,none
+Rhythm Heaven: The Best+,3DS,2015,none
+"Transformers: Revenge of the Fallen (XBox 360, PS3, & PC Versions)",PS3,2009,none
+Fire Emblem: Monsh? no Nazo,SNES,1994,fuzzy
+Nintendo Presents: New Style Boutique 2 - Fashion Forward,3DS,2015,none
+Naruto: Clash of Ninja,GC,2003,rejected
+Metro: Last Light,PS4,2014,none
+Sniper Elite 3,PS4,2014,fuzzy
+100 Classic Books,DS,2008,rejected
+Naruto Shippuden: Ultimate Ninja 4,PS2,2007,rejected
+Puzzler Brain Games,Wii,2012,none
+Dragon Quest Monsters: Caravan Heart,GBA,2003,rejected
+Rocksmith 2014,PC,2013,rejected
+LEGO Marvel Super Heroes,PSV,2013,none
+"Transformers: The Game (XBox 360, PS2, PS3, Wii & PC Versions)",PSP,2007,none
+Dead or Alive 5,PS3,2012,rejected
+Diablo III,XOne,2014,none
+God of War III,PS4,2015,none
+"Transformers: Revenge of the Fallen (XBox 360, PS3, & PC Versions)",X360,2009,none
+Sonic & All-Stars Racing Transformed,X360,2012,fuzzy
+Rocksmith 2014,PS4,2014,rejected
+Toshochu: Run for Money,3DS,2012,none
+"Transformers: The Game (XBox 360, PS2, PS3, Wii & PC Versions)",X360,2007,none
+Naruto: Ultimate Ninja,PS2,2003,rejected
+New Play Control! Pikmin 2,Wii,2009,rejected
+Avatar: The Game,PSP,2009,none
+Tomb Raider (2013),XOne,2014,none
+Total War: Shogun 2,PC,2011,none
+Yakuza 5,PS3,2012,rejected
+"Transformers: The Game (XBox 360, PS2, PS3, Wii & PC Versions)",Wii,2007,none
+Tales of Zestiria,PS3,2015,fuzzy
+Dark Souls II,PS4,2015,fuzzy
+"Transformers: War for Cybertron (XBox 360, PS3, & PC Versions)",X360,2010,none
+Naruto: Ultimate Ninja 2,PS2,2004,rejected
+The Mysterious Murasame Castle,NES,1986,none
+Fullmetal Alchemist and the Broken Angel,PS2,2003,rejected
+Hamtaro: Ham-Hams Unite!,GB,2001,none
+WWF Raw,XB,2002,none
+FIFA Soccer 07,XB,2006,fuzzy
+Inazuma Eleven,DS,2008,rejected
+Ninokuni: Shikkoku no Madoushi,DS,2010,none
+Tales of Symphonia,PS3,2013,none
+Let's Draw!,DS,2008,rejected
+Inazuma Eleven GO,3DS,2011,none
+Epic Mickey 2: The Power of Two,X360,2012,none
+Mystery Dungeon: Shiren the Wanderer,DS,2006,rejected
+FIFA 12,PSP,2011,none
+Sonic & All-Stars Racing Transformed,WiiU,2012,fuzzy
+Naruto Shippuden: Clash of Ninja Revolution 3,Wii,2009,fuzzy
+Final Fantasy Explorers,3DS,2014,rejected
+Jam With the Band,DS,2008,rejected
+"Transformers: War for Cybertron (XBox 360, PS3, & PC Versions)",PS3,2010,none
+Euro Truck Simulator,PC,2008,rejected
+Atelier Rorona: Alchemist of Arland,PS3,2009,rejected
+Monster Hunter Freedom 2,PS3,2011,none
+RPG Maker,PS,1997,rejected
+Epic Mickey 2: The Power of Two,PS3,2012,none
+"Transformers: Revenge of the Fallen (XBox 360, PS3, & PC Versions)",Wii,2009,none
+LEGO Marvel Super Heroes,DS,2013,none
+One Piece: Grand Battle!,PS,2001,rejected
+"Transformers: Revenge of the Fallen (XBox 360, PS3, & PC Versions)",PS2,2009,none
+Metal Gear Solid HD Edition,PSV,2012,none
+Yu-Gi-Oh! Forbidden Memories (JP sales),PS,1999,rejected
+FIFA Soccer 13,WiiU,2012,none
+Fable,X360,2014,none
+Shadowrun,X360,2007,none
+Clash of Elementalists,DS,2010,none
+FIFA 12,PC,2011,none
+Inazuma Eleven Go 2: Chrono Stone,3DS,2012,none
+Mad Max (2015),XOne,2015,none
+Space Invaders,SNES,1994,rejected
+Thief (2014),XOne,2014,none
+Tales of Hearts,PSV,2013,fuzzy
+The Walking Dead: Season One,PS4,2014,fuzzy
+Transformers: Revenge of the Fallen (Wii & PS2 Version),DS,2009,none
+Naruto: Gekito Ninja Taisen! 3,GC,2004,fuzzy
+Naruto: Ultimate Ninja 3,PS2,2005,rejected
+Flight Control Rocket,GBA,2005,none
+Sleeping Dogs,PS4,2014,none
+Kumamon Bomber: Puzzle de Kumamon Taisou,GC,2005,none
+Harvest Moon: Grand Bazaar,DS,2008,rejected
+Hyrule Warriors,3DS,2016,none
+Attack on Titan: Humanity in Chains,3DS,2013,rejected
+Jampack Spring 2004 (RP-T),PS2,2003,none
+"Transformers: Revenge of the Fallen (XBox 360, PS3, & PC Versions)",PSP,2009,none
+FIFA Soccer 13,PC,2012,fuzzy
+Avatar: The Game,DS,2009,none
+"Transformers: The Game (XBox 360, PS2, PS3, Wii & PC Versions)",PS3,2007,none
+Thief (2014),PS3,2014,none
+Rocksmith 2014,XOne,2014,rejected
+Mystery Dungeon: Shiren the Wanderer,SNES,1995,none
+FIFA 12,3DS,2011,none
+Saints Row IV,PS4,2015,none
+Phantasy Star Ø,DS,2008,fuzzy
+Batman: Arkham City,WiiU,2012,none
+Lilo & Stitch 2: Hämsterviel Havoc,GBA,2004,none
+Etrian Odyssey IV: Legends of the Titans,3DS,2012,fuzzy
+Toukiden: The Age of Demons,PSV,2013,rejected
+Mobile Suit Gundam: Extreme VS Full Boost,PS3,2014,none
+FIFA Soccer 13,PSP,2012,fuzzy
+Dishonored,PS4,2015,none
+Senran Kagura Shinovi Versus: Sh?jo-tachi no Sh?mei,PSV,2013,none
+Naruto: Ultimate Ninja 3 (JP sales),PS2,2005,fuzzy
+James Bond 007: Legends,PS3,2012,none
+Ryu Ga Gotoku Kenzan!,PS3,2008,none
+Pac-Man All-Stars,PS3,2011,none
+Transformers: Revenge of the Fallen (DS Versions),DS,2009,none
+Pandora's Tower,Wii,2011,rejected
+Ape Escape Academy,PSP,2004,rejected
+Dead or Alive 5,PS4,2015,rejected
+NeoGeo Battle Coliseum,PS2,2005,rejected
+Parodius,PS,1994,rejected
+Naruto: Gekito Ninja Taisen! 4,GC,2005,fuzzy
+Clash of the Titans,PS3,2010,none
+Sniper Elite 3,XOne,2014,fuzzy
+J Stars Victory Vs.,PS3,2014,none
+One Piece: Romance Dawn - Bouken no Yoake,PSP,2012,none
+Bust-A-Move '99,PS,1997,rejected
+Sniper Elite 3,X360,2014,none
+Naruto: Ultimate Ninja (JP sales),PS2,2003,rejected
+Romance of the Three Kingdoms VII,PS2,2000,rejected
+Sniper Elite 3,PS3,2014,none
+Metro: Last Light,XOne,2014,none
+Doubutsu no Mori,N64,2001,none
+Naruto: Ninja Destiny (US sales),DS,2006,rejected
+Shin Megami Tensei: Devil Summoner - Soul Hackers,SAT,1997,none
+Final Fantasy IV,PS,1997,rejected
+Music Maker,PS2,2001,rejected
+The Legend of Heroes: Trails of Cold Steel,PSV,2013,rejected
+A Collection of Classic Games from the Intellivision,PS,1999,none
+Decathlete,SAT,1994,rejected
+DmC: Devil May Cry,PS4,2015,none
+Toukiden Kiwami,PSV,2014,none
+Glory of Heracles,DS,2008,rejected
+James Bond 007: Legends,X360,2012,none
+Harvest Moon DS Cute (US sales),DS,2005,rejected
+Thief (2014),X360,2014,none
+Lupin the 3rd: Treasure of the Sorcerer King,PS2,2002,rejected
+Kurohyou: Ryu ga Gotoku Shinshou,PSP,2010,none
+Punch-Out!!,Wii,2007,rejected
+FIFA Soccer 13,3DS,2012,fuzzy
+Viz,N64,1998,none
+"Sakura Wars: So Long, My Love",PS2,2005,rejected
+Battle & Get! Pokemon Typing DS,DS,2011,none
+Tales of Phantasia,GBA,2003,rejected
+Need for Speed: Most Wanted,WiiU,2013,none
+Lord of Darkness,SNES,1991,rejected
+Dynasty Warriors: Gundam,PS2,2008,fuzzy
+FIFA Soccer 07,X360,2006,rejected
+Hatsune Miku: Project Diva f,PS3,2013,fuzzy
+Tohoku Daigaku Karei Igaku Kenkyuusho - Kawashima Ryuuta Kyouju Kanshuu - Mono Sugoku Nou o Kitaeru 5-Funkan no Oni Training,3DS,2012,none
+F1 2016 (Codemasters),PS4,2016,none
+Ace Attorney 6,3DS,2016,none
+Ninja Gaiden Sigma,PSV,2012,fuzzy
+Skylanders: SuperChargers,Wii,2015,none
+J Stars Victory Vs.,PSV,2014,none
+Inazuma Eleven GO 3: Galaxy,3DS,2013,none
+The Elder Scrolls IV: Oblivion,PC,2006,rejected
+Etrian Odyssey Untold: The Millennium Girl,3DS,2013,none
+Muramasa: The Demon Blade,PSV,2013,none
+Tokyo Jungle,PS3,2012,rejected
+Journey,PS3,2012,none
+Final Fantasy Type-0,XOne,2015,fuzzy
+Medabots AX: Metabee,GBA,2002,none
+Transformers: War for Cybertron (DS Version),DS,2010,none
+Marvel vs. Capcom Origins,PS2,2006,none
+Pro Yaky? Spirits 2011,PSP,2011,fuzzy
+K-1 Revenge,PS,1997,rejected
+"What Did I Do to Deserve This, My Lord!? 2",PSP,2008,rejected
+Pro Yaky? Spirits 2010,PSP,2010,fuzzy
+XS Airboat Racing,PS,2002,rejected
+Sands of Destruction,DS,2008,rejected
+Epic Mickey 2: The Power of Two,WiiU,2012,none
+Naruto: Path of the Ninja 2,DS,2006,rejected
+Girls Mode 3: Kirakira Code,3DS,2015,none
+Hatsune Miku: Project Diva f,PSV,2012,rejected
+Gundam Battle Assault,PS,1998,rejected
+Naruto Shippuden: Ninja Council 4,DS,2007,rejected
+Naruto: Ninja Council 2 European Version,DS,2005,rejected
+Dark Souls II,XOne,2015,fuzzy
+Hatsune Miku: Project Mirai 2,3DS,2013,rejected
+Ragnarok DS,DS,2008,rejected
+The Legend of Heroes: Trails of Cold Steel,PS3,2013,rejected
+Shin Megami Tensei x Fire Emblem,WiiU,2015,none
+Naruto: Ninja Council,GBA,2003,rejected
+Darksiders II,PS4,2015,rejected
+The Legend of Heroes: Trails in the Sky First Chapter,PSP,2006,rejected
+Steins;Gate,PSV,2013,rejected
+Naruto: Clash of Ninja (JP sales),GC,2003,rejected
+Yoga Wii,Wii,2009,none
+Disgaea D2: A Brighter Darkness,PS3,2013,none
+Pro Yaky? Spirits 2010,PS3,2010,fuzzy
+The Amazing Spider-Man (Console Version),DS,2012,none
+Little Battlers eXperience: Baku Boost,3DS,2012,none
+Attack on Titan (KOEI),PS4,2016,none
+The King of Fighters Collection: The Orochi Saga,PS2,2006,rejected
+Arcana Heart 3,PS3,2011,rejected
+State of Decay,XOne,2015,rejected
+Harvest Moon: More Friends of Mineral Town,GBA,2003,rejected
+Kurohyou 2: Ryu ga Gotoku Ashura Hen,PSP,2012,none
+Speed Punks,PS,1998,rejected
+The Legend of Heroes VII: The Trail of Blue,PSP,2011,none
+Saints Row IV,XOne,2015,none
+Pro Yaky? Spirits 2013,PS3,2013,fuzzy
+Pro Yaky? Spirits 2013,PSP,2013,fuzzy
+Pro Yaky? Spirits 2012,PSP,2012,fuzzy
+Record of Agarest War,X360,2008,rejected
+Sleeping Dogs,XOne,2014,none
+Shiren the Wanderer,Wii,2008,rejected
+The Rise of the Argonauts,PS3,2008,none
+Ninja Gaiden 3,WiiU,2012,none
+Great Phoenix Wright: Ace Attorney - Naruhodou Ryuunosuke no Bouken,3DS,2015,none
+Final Fantasy XI,X360,2006,rejected
+Story of Seasons: Good Friends of the Three Villages,3DS,2016,none
+Mahjong: Journey Quest for Tikal,DS,2008,rejected
+Naruto: Ninja Destiny,DS,2006,rejected
+The Amazing Spider-Man (Console Version),3DS,2012,none
+Hyperdevotion Noire: Goddess Black Heart,PSV,2014,none
+Pro Yaky? Spirits 4,PS2,2007,fuzzy
+Face Training,DS,2007,rejected
+Pro Yaky? Spirits 2012,PS3,2012,fuzzy
+Thomas the Tank Engine & Friends,GBA,2004,none
+La Pucelle: Tactics,PS2,2002,rejected
+Happy Cooking,DS,2006,rejected
+The Walking Dead: Season One,PSV,2013,fuzzy
+Ar tonelico 2: Melody of Metafalica,PS2,2007,rejected
+FIFA Soccer 07,GC,2006,none
+Super Robot Taisen UX,3DS,2013,none
+Pro Yaky? Spirits 2011,PS3,2011,fuzzy
+Tokyo Xtreme Racer DRIFT,PS2,2003,rejected
+Hyperdimension Neptunia,PSV,2013,none
+F1 Challenge,SAT,1994,rejected
+Disgaea 4: A Promise Unforgotten,PSV,2014,rejected
+Pro Yaky? Spirits 5,PS2,2008,fuzzy
+Yu-Gi-Oh! Zexal World Duel Carnival,3DS,2013,none
+Global Defence Force,PS2,2005,rejected
+Yakuza Zero: The Place of Oath,PS4,2015,none
+Shin Megami Tensei IV: Final,3DS,2016,none
+The Rise of the Argonauts,X360,2008,none
+Naruto Shippuden: Ultimate Ninja 5,PS2,2007,rejected
+Shin Megami Tensei: Devil Summoner 2 - Raidou Kuzunoha vs. King Abaddon (JP sales),PS2,2008,fuzzy
+Valkyria Chronicles,PS4,2016,rejected
+Project X Zone 2: Brave New World,3DS,2015,none
+Mobile Suit Gundam: Extreme VS Force,PSV,2015,rejected
+Hamster Heroes,Wii,2008,rejected
+Clash of the Titans,X360,2010,rejected
+The Amazing Spider-Man (Console Version),Wii,2012,none
+The Legend of Heroes VII: The Trail of Zero,PSP,2010,none
+Pro Yaky? Spirits 3,PS2,2006,fuzzy
+SimEarth: The Living Planet,SNES,1991,rejected
+Culdcept SAGA,X360,2006,rejected
+Shinobido 2: Tales of the Ninja,PSV,2011,none
+Naruto: Ultimate Ninja Heroes 2 - The Phantom Fortress,PSP,2006,rejected
+Dynasty Warriors 8,X360,2013,rejected
+LEGO Legends of Chima: Laval's Journey,PSV,2013,fuzzy
+Racing Lagoon,PS,1999,none
+Mr. Driller 2,GBA,2001,rejected
+Imagine: Ice Champions,DS,2007,rejected
+Culdcept,3DS,2012,rejected
+Senran Kagura: Sh?jo-tachi no Shinei,3DS,2011,fuzzy
+Deadly Premonition,PS3,2010,none
+Jewel Quest Solitaire,DS,2009,rejected
+Kidou Senkan Nadesico,SAT,1997,rejected
+GoldenEye 007 (2010),DS,2010,none
+Mind Zero,PSV,2013,none
+The Legend of Heroes: Trails of Cold Steel II,PSV,2014,rejected
+Tokyo Xanadu,PSV,2015,rejected
+Pro Yaky? Spirits 6,PS3,2009,fuzzy
+Code:Realize - Sousei no Himegimi,PSV,2014,none
+Shin Megami Tensei: Devil Summoner - Soul Hackers,PS,1999,none
+Summon Night 5,PSP,2013,rejected
+Black * Rock Shooter: The Game,PSP,2011,rejected
+Making History: The Great War,Wii,2010,none
+Dishonored,XOne,2015,none
+Pinball Hall of Fame: The Gottlieb Collection,Wii,2006,rejected
+Record of Agarest War 2,PS3,2010,rejected
+Senran Kagura Burst: Guren no Sh?jo-tachi,3DS,2012,none
+The Legend of Heroes II: Prophecy of the Moonlight Witch,PSP,2004,rejected
+Okami,PS3,2012,none
+Marvel vs. Capcom 2: New Age of Heroes,DC,2000,none
+Naruto Shippuden: Ninja Destiny 3,DS,2006,rejected
+"Holy Invasion of Privacy, Badman! What Did I Do to Deserve This?",PSP,2007,rejected
+Injustice: Gods Among Us,PSV,2013,none
+The Bombing Islands,PS,1997,rejected
+Earth Defense Force 2: Invaders from Planet Space,PSP,2011,none
+Pro Yaky? Spirits 2014,PS3,2014,fuzzy
+Doukyuusei,TG16,1995,none
+Football Manager 2012,PSP,2011,none
+Ape Escape Academy (jp sales),PSP,2004,rejected
+Zetta Hero Project: Unlosing Ranger vs. Darkdeath Evilman,PSP,2010,none
+Famista Returns,3DS,2015,none
+Marvel vs. Capcom 2: New Age of Heroes,XB,2002,none
+SNK vs. Capcom: The Match of the Millennium,PS2,2006,none
+Football Manager 2014,PSV,2013,none
+Kamen Rider Battle: Ganbaride,DS,2010,none
+Suikoden: Tsumugareshi Hyakunen no Toki,PSP,2012,none
+Pro Yaky? Spirits 6,PS2,2009,fuzzy
+Freddi Fish: ABC under the sea,DS,2008,rejected
+Shiren the Wanderer 4 - God's Eye and the Demon's Navel,DS,2010,none
+DmC: Devil May Cry,XOne,2015,none
+SingStar Latino,PS2,2007,rejected
+Monster Rancher DS,DS,2008,rejected
+James Bond 007: Legends,WiiU,2012,none
+Attack on Titan (KOEI),PSV,2016,none
+NBA 08,PS3,2007,none
+Onechanbara: Bikini Samurai Squad,X360,2006,rejected
+Fuse (Insomniac),X360,2013,none
+Assassination Classroom: Grand Siege on Kuro-sensei,3DS,2015,fuzzy
+The Sky Crawlers: Innocent Aces,Wii,2008,rejected
+Operation Abyss: New Tokyo Legacy,PSV,2014,none
+Resident Evil,PS3,2006,rejected
+Kidou Senshi Gundam Seed Battle Destiny,PSV,2012,none
+"Kilari: Na-san, Mon Meilleur Ami",DS,2006,rejected
+Strikers 1945,PS,1998,rejected
+Bomberman Party Edition,PS,1998,rejected
+Gotouchi Tetsudou: Gotouchi Chara to Nihon Zenkoku no Tabi,3DS,2014,fuzzy
+Fuse (Insomniac),PS3,2013,none
+Making History: The Great War,PSP,2010,none
+Shin Megami Tensei: Devil Survivor 2,3DS,2015,none
+The Legend of Heroes: Trails of Cold Steel II,PS3,2014,rejected
+McDROID,Wii,2011,none
+Grand Theft Auto: San Andreas,X360,2008,none
+Mahou Shoujo Lyrical Nanoha A's Portable: The Gears of Destiny,PSP,2011,fuzzy
+Gungnir: Mayari no Gunshin to Eiyuu Sensou,PSP,2011,none
+Etrian Odyssey V,3DS,2016,none
+Makai Shin Trillion,PSV,2014,none
+Hyperdimension Neptunia Re;Birth 3,PSV,2014,fuzzy
+Yakuza,PS3,2012,none
+Retro Game Challenge,DS,2007,rejected
+Pocket Soccer League: Calciobit,3DS,2012,none
+Jake Hunter Detective Story: Memories of the Past,DS,2007,rejected
+Skylanders: SuperChargers,3DS,2015,none
+Pro Yaky? Spirits 5,PS3,2008,fuzzy
+Criminal Girls: Invite Only,PSV,2013,rejected
+Super Run For Money Tousouchuu Atsumare! Saikyou no Tousou Monotachi,3DS,2015,none
+The History Channel: Battle for the Pacific,Wii,2007,fuzzy
+Naruto Shippuden: Naruto vs. Sasuke,DS,2008,rejected
+Tales of Phantasia (PS1 & PSP Versions),PSP,2006,none
+Thief (2014),PC,2014,none
+Michael Jackson: The Experience,PSV,2011,fuzzy
+My Little Sister Can't Be This Cute Portable,PSP,2012,none
+Picross 3D 2,3DS,2015,none
+The Book of Unwritten Tales,PC,2009,rejected
+Carnage Heart,PS,1995,rejected
+Tales of the World: Reve Unitia,3DS,2014,none
+Digimon Digital Card Battle,PS,1999,rejected
+Kuroko's Basketball: Miracle Game,PSP,2012,none
+Pro Yaky? Spirits 2010,PS2,2010,fuzzy
+Mickey's Speedway USA (weekly JP sales),N64,2000,none
+Macross 30: Ginga o Tsunagu Utagoe,PS3,2013,none
+Kidou Senshi Gundam UC,PS3,2012,none
+Etrian Odyssey II: Heroes of Lagaard,3DS,2014,none
+Ridge Racer 2,PSP,2006,rejected
+Little Battlers eXperience W,3DS,2013,fuzzy
+America's Next Top Model,DS,2008,rejected
+Shellshock,PS,1995,rejected
+Creeper World 3: Arc Eternal,Wii,2009,none
+3D Tank Warfare Simulator Panzer Front,PS,1999,rejected
+SNK vs. Capcom: SVC Chaos,XB,2004,none
+Harvest Moon DS Cute (jp sales),DS,2005,rejected
+Earth Defense Force 2025.1: The Shadow of New Despair,PS4,2015,fuzzy
+Naruto Shippuden: Gekito Ninja Taisen! EX,Wii,2007,fuzzy
+Retro Game Challenge (US sales),DS,2007,rejected
+Wasteland 2,PC,2015,rejected
+Dead or Alive 5,PSV,2013,none
+Ciel Nosurge: Ushinawareta Hoshi e Sasagu Uta,PSV,2012,none
+Kuroko's Basketball: Miracle Game,3DS,2014,none
+Ghostbusters: The Video Game (DS Version),PC,2010,none
+Risen 3: Titan Lords,PC,2014,none
+Ouchi Mainichi Tamagotchi,3DS,2012,none
+The Amazing Spider-Man (Console Version),WiiU,2013,none
+Devil May Cry 4,PS4,2015,rejected
+Hakuoki: Demon of the Fleeting Blossom,PSP,2009,rejected
+Destroy All Humans! Path of the Furon,PS3,2009,rejected
+Wild ARMs: Alter Code F,PS2,2003,rejected
+Spectral Force Genesis,DS,2008,rejected
+Ratchet & Clank Future: Quest for Booty,PS3,2008,none
+Inazuma Eleven 3,3DS,2013,none
+Shin Ken to Mah? to Gakuenmono. Toki no Gakuen,PSP,2012,none
+Mugen Keitai Disgaea,PS2,2007,none
+The $1 Pyramid,Wii,2011,none
+Pro Yaky? Spirits 2014,PSP,2014,fuzzy
+Naruto Shippuden: Gekito Ninja Taisen! EX 2,Wii,2007,fuzzy
+Hyperdimension Neptunia Re;Birth 2,PSV,2014,fuzzy
+Nobunaga's Ambition: Iron Triangle,PS2,2006,rejected
+Harvest Moon: Boy & Girl,PSP,2005,rejected
+F1 2016 (Codemasters),XOne,2016,none
+Spectral Force 3,X360,2006,rejected
+Fire Pro Wrestling Returns,PS2,2005,rejected
+Royal Palace of White Sword and The City of Gentiles,XB,2005,none
+FIFA 12,PS2,2011,none
+Ys I & II Chronicles,PSP,2009,rejected
+Chameleon,PSP,2006,rejected
+Dead or Alive 5,XOne,2015,rejected
+Bomberman Jetters,GC,2002,rejected
+TOCA Race Driver 3,PS2,2006,fuzzy
+Puchi Puchi Virus,DS,2007,rejected
+Steins;Gate,PS3,2012,rejected
+Kamen Rider: Travelers Senki,3DS,2013,none
+One Piece: Romance Dawn - Bouken no Yoake,3DS,2013,none
+I Am In The Movie,Wii,2012,none
+Nobunaga's Ambition: Rise to Power,PS2,2004,rejected
+Steins;Gate: Hiyoku Renri no Darling,X360,2011,none
+The Space Bar,SAT,1996,none
+Gekijouban Madoka Magicka: The Battle Pentagram,PSV,2013,none
+Criminal Girls: Invite Only,PSP,2010,none
+Need for Speed: Most Wanted,PC,2012,rejected
+Titanic Mystery,DS,2010,rejected
+Genkai Totsuki Moero Chronicle,PSV,2014,none
+Tears to Tiara: Garland of the Earth,PS3,2008,none
+Nicola Kanshuu: Model Oshare * Audition Platina,3DS,2012,fuzzy
+Yoru no Nai Kuni,PS4,2015,none
+Naruto Shippuden: Gekito Ninja Taisen! EX 3,Wii,2008,fuzzy
+Yoru no Nai Kuni,PSV,2015,none
+PhotoKano,PSV,2013,none
+Record of Agarest War,PS3,2007,rejected
+Utawarerumono: Itsuwari no Kamen,PSV,2015,none
+Dark Souls,PC,2012,none
+"Hi! Hamtaro - Little Hamsters,big Adventures: Ham-Ham Challenge",DS,2005,rejected
+Vanguard Bandits,PS,1998,rejected
+The Legend of Heroes VII: The Trail of Zero,PSV,2012,none
+Pro Yaky? Spirits 2011,3DS,2011,fuzzy
+Teenage Mutant Ninja Turtles: Tournament Fighters,NES,1992,rejected
+Cut the Rope,3DS,2014,none
+Classic Action: Devilish,DS,2005,rejected
+OverBlood 2,PS,1998,rejected
+Secret Files: Tunguska,Wii,2008,rejected
+Pro Yaky? Spirits 2014,PSV,2014,fuzzy
+Mario Tennis,Wii,2010,none
+Shin Chan: Las Nuevas Aventuras Para Wii!,Wii,2006,rejected
+Transformer: Rise of the Dark Spark (3DS),3DS,2014,fuzzy
+Imagine: Gymnast,DS,2008,rejected
+Future Card Buddy Fight: Yuujou no Bakunetsu Fight,3DS,2015,fuzzy
+Sly 2: Band of Thieves,PS3,2010,none
+Hyperdimension Neptunia Victory,PSV,2014,none
+Gundam Try Age SP,3DS,2014,none
+Pro Yaky? Spirits 4,PS3,2007,fuzzy
+Speed Racer,PS,1996,rejected
+Atelier Meruru: Alchemist of Arland 3,PSV,2013,none
+Broken Sword 5: The Serpent's Curse,PS4,2015,rejected
+Legend of Kay,PS4,2015,none
+Growlanser IV: Over Reloaded,PSP,2011,none
+Panzer Tactics,DS,2007,none
+Pro Yaky? Spirits 2013,PSV,2013,fuzzy
+Unchained Blades,PSP,2011,none
+There,PS,2002,none
+A-Train: City Simulator,3DS,2014,fuzzy
+A New Beginning,PC,2010,rejected
+Bubble Bobble: Old & New,GBA,2002,rejected
+Naruto Shippuden: Gekito Ninja Taisen! Special,Wii,2010,fuzzy
+Jissen Pachislot Secrets! Fist of the North Star F - Seikimatsu Kyuuseishu Densetsu,PS3,2012,none
+Akai Katana Shin,X360,2011,none
+Risen 3: Titan Lords,PS4,2015,none
+The Great Escape,XB,2003,rejected
+Metal Gear Solid: Social Ops,PS2,2002,none
+Flipnic: Ultimate Pinball,PS2,2003,rejected
+The Legend of Heroes VII: The Trail of Blue,PSV,2014,none
+Darksiders II,XOne,2015,rejected
+JoJo's Bizarre Adventure: All Star Battle,3DS,2012,none
+Attack on Titan (KOEI),PS3,2016,none
+Starry ? Sky: In Summer,PSP,2010,none
+FIFA Soccer 07,DS,2006,rejected
+I Am In The Movie,PSP,2012,none
+Worms 3D,XB,2003,rejected
+Crazy Chicken: Pharaoh's Treasure,DS,2007,rejected
+Arcana Heart 3,PSV,2014,none
+Steins;Gate: Hiyoku Renri no Darling,PSP,2012,none
+Game of Thrones (Telltale),PS3,2015,none
+The History Channel: Battle for the Pacific,X360,2007,fuzzy
+Jewel Master: Cradle of Persia,DS,2012,rejected
+Project Setsuna,PS4,2016,none
+Yomawari,PSV,2015,none
+Romance of the Three Kingdoms 13,PS4,2015,rejected
+Utawarerumono: Itsuwari no Kamen,PS4,2015,none
+Pro Yaky? Spirits 2012,PSV,2012,fuzzy
+Broken Sword II: The Smoking Mirror,PS,1997,rejected
+Ski Region Simulator,PC,2011,none
+A-Train 6,PS2,2000,rejected
+Legend of Kay,WiiU,2015,none
+Medabots: Metabee,GBA,2002,none
+NHL Legacy,X360,2015,none
+Shiren the Wanderer 5 Plus: Fortune Tower and the Dice of Fate,PSV,2015,none
+McDROID,PSP,2011,none
+Zyuden Sentai Kyoryuger: Game de Gaburincho!!,3DS,2013,fuzzy
+Venetica,PC,2009,rejected
+ZombiU,PS4,2016,none
+Domino Rally,Wii,2007,rejected
+Utawarerumono: Futari no Hakuoro,PSV,2016,none
+Chaos;Child,PSV,2015,rejected
+Winning Post 8,PS3,2014,none
+Choujikuu Yousai Macross: Do You Remember Love,PS3,2012,none
+JoJo no Kimy? na B?ken Fantomu Buraddo,PS2,2006,none
+Powerdrome,PS2,2004,fuzzy
+Tsumiki: Block Drop Mania,DS,2007,rejected
+Koi to Senkyo to Chocolate Portable,PSP,2012,none
+Project Setsuna,PSV,2016,none
+Hakuoki: Stories of the Shinsengumi,PS3,2010,rejected
+Starry ? Sky: In Spring,PSP,2010,none
+Secret Files: Tunguska,DS,2008,rejected
+Caligula,PSV,2016,none
+Dungeon Raiders,DS,2009,rejected
+Rave Master,GC,2002,rejected
+Corpse Party: Blood Covered - Repeated Fear,PSP,2010,none
+Boing! Docomodake DS,DS,2007,rejected
+Saiyuki: Journey West,PS,1999,rejected
+Soul Eater: Plot of Medusa,DS,2008,none
+Color Cross,DS,2008,rejected
+Forza Motorsport 3: Ultimate Edition,X360,2010,none
+Romance of the Three Kingdoms VI: Awakening of the Dragon,PS,1998,rejected
+Rain (2013),PS3,2013,none
+Utawarerumono: Itsuwari no Kamen,PS3,2015,none
+Game of Thrones (Telltale),PS4,2015,none
+Shin Hayarigami,PSV,2014,rejected
+Ride to Hell,PS3,2013,none
+B-Boy,PSP,2006,rejected
+Cocoto Kart Racer,DS,2004,rejected
+Crazy Chicken: Atlantis Quest,DS,2007,rejected
+Hakuouki: Bakumatsu Musou Roku,PSP,2012,none
+Mahjong 3D: Warriors of the Emperor,3DS,2011,rejected
+Atelier Ayesha: The Alchemist of Dusk,PSV,2014,fuzzy
+Yoru no Nai Kuni,PS3,2015,none
+Toukiden Kiwami,PSP,2014,none
+Avatar: The Game,PC,2009,none
+Ape Escape,PS3,2010,none
+Nanda's Island,DS,2009,rejected
+Atelier Escha & Logy: Alchemists of the Dusk Sky,PSV,2015,fuzzy
+Nobunaga's Ambition: Sphere of Influence - Sengoku Risshiden,PS4,2016,none
+Nobunaga's Ambition (3DS),3DS,2013,none
+TOCA Race Driver 2,XB,2004,none
+Hyperdimension Neptunia mk2,PSV,2014,none
+Sonic the Hedgehog 2 (8-bit),GG,1992,none
+Resident Evil Director's Cut,PS3,2006,none
+Dai Senryaku VII: Modern Military Tactics,XB,2003,rejected
+Yowamushi Pedal,3DS,2015,none
+Record of Agarest War: Marriage,PSP,2012,fuzzy
+Starry ? Sky: After Spring,PSP,2009,none
+Naruto Shippuden: Dairansen! Kage Bunshin Emaki,DS,2008,fuzzy
+Mechanic Escape,PS3,2012,none
+Card Fight!! Vanguard G: Stride to Victory!!,3DS,2016,fuzzy
+Maken Shao: Demon Sword,PS2,2001,rejected
+Playmobil Top Agents,DS,2010,rejected
+Utawarerumono: Futari no Hakuoro,PS4,2016,none
+Puyo Pop Fever,PSP,2004,rejected
+Hana to Ikimo no Rittai Zukan,3DS,2011,fuzzy
+Amagami,PSV,2014,none
+Breath of Fire III,PSP,2005,rejected
+Hitman (2016),PS4,2016,none
+Doki Doki! PreCure Narikiri Life!,3DS,2013,fuzzy
+The Wolf Among Us,X360,2011,rejected
+Shiren the Wanderer 4 - God's Eye and the Demon's Navel,PSP,2012,none
+Ou to Maou to 7-nin no Himegimitachi: Shin Ousama Monogatari,PSV,2012,none
+Unchained Blades,3DS,2011,none
+The Legend of Heroes: Trails in the Sky First Chapter,PS3,2012,none
+Who Wants to be a Millionaire: 1st Edition,DS,2007,rejected
+Romance of the Three Kingdoms 13,PS3,2015,rejected
+Hyperdimension Neptunia Victory II,PS4,2015,none
+Nobunaga's Ambition: Sphere of Influence - Sengoku Risshiden,PSV,2016,none
+Battle Hunter,PS,1999,rejected
+Dragon Ball: Advanced Adventure,GBA,2004,rejected
+Doom II: Hell on Earth,GBA,2002,none
+Ragnarok Odyssey,PS3,2014,none
+Winning Post 8,PSV,2014,none
+Garfield: The Search for Pooky,GBA,2003,rejected
+Galaxy Fight,SAT,1994,rejected
+Chaos Wars,PS2,2006,rejected
+Toki no Kizuna: Sekigahara Kitan,PSP,2012,none
+NHL Legacy,PS3,2015,none
+Tears to Tiara Anecdotes: The Secret of Avalon,PS3,2009,none
+Rhapsody: A Musical Adventure,PS,1998,rejected
+Castlevania: Lords of Shadow - Reverie,PS3,2011,none
+Hotel Giant 2,PC,2008,rejected
+Sangoku Koi Senki: Otome no Heihou!,PSP,2012,none
+Onechanbara Z Kagura,PS3,2013,none
+Travel Coach: Europe 1,DS,2008,rejected
+Cooking Mama: My Sweets Shop,3DS,2014,rejected
+Championship Manager Season 01/02,PC,2001,rejected
+Zatch Bell! Electric Arena,GBA,2003,rejected
+TOCA Race Driver 3,XB,2006,none
+Resident Evil 4 HD,PS4,2016,none
+Gekiatsu!! Pachi Game Tamashi Max: Evangelion 7 x Seimei no Kodou,PS3,2012,fuzzy
+Mame Goma: Shiro to Kuro no Meikyuu,3DS,2012,none
+"Crouching Tiger, Hidden Dragon",GBA,2003,rejected
+Clash of Elementalists,3DS,2013,none
+Criminal Girls 2,PSV,2015,none
+Who Wants to be a Millionaire: 1st Edition,Wii,2007,rejected
+Nobunaga's Ambition: Sphere of Influence - Sengoku Risshiden,PS3,2016,none
+Romance of the Three Kingdoms (3DS),3DS,2013,fuzzy
+Game of Thrones (Telltale),X360,2015,none
+Yumi's Odd Odyssey,3DS,2013,none
+Safari Adventures: Africa,Wii,2007,rejected
+CT Special Forces,GBA,2002,rejected
+Cooking Mama 5: Bon Appetit!,3DS,2013,none
+The Walking Dead: Season One,PC,2012,rejected
+Battle vs. Chess,X360,2011,none
+Sorcery Saga: The Curse of the Great Curry God,PSV,2013,fuzzy
+LEGO Legends of Chima: Laval's Journey,DS,2013,fuzzy
+Montessori Music,DS,2008,rejected
+Toaru Majutsu no Kagaku no Ensemble,PSP,2013,fuzzy
+Medabots 9: Metabee / Rokusho,3DS,2015,none
+Doodle Hex,DS,2008,rejected
+Airship Q,PSV,2015,none
+Renai 0 Kilometer,PSP,2013,fuzzy
+World Sports Competition,PS3,2009,none
+Bad Apple Wars,PSV,2015,rejected
+Blokus Portable: Steambot Championship,PSP,2006,rejected
+Gotouchi Tetsudou: Gotouchi Chara to Nihon Zenkoku no Tabi,WiiU,2014,fuzzy
+Klonoa 2: Dream Champ Tournament,GBA,2002,rejected
+Big Mountain 2000,N64,1998,rejected
+The Idolmaster: Gravure For You! Vol. 5,PS3,2012,fuzzy
+Royal Palace of White Sword and The City of Gentiles,PC,2009,none
+Hyperdimension Neptunia Vs. Sega Hard Girls: Yume no Gattai Special,PSV,2015,fuzzy
+Worms,PS3,2009,none
+Game of Thrones (Telltale),XOne,2015,none
+Attack on Titan (KOEI),XOne,2016,none
+New Tokyo Legacy: Operation Babel,PSV,2015,rejected
+DeathSmiles II,X360,2010,fuzzy
+Ao no Kanata no Four Rhythm,PSV,2016,none
+Trine 2,WiiU,2012,none
+Kamigami no Asobi,PSP,2013,none
+Moto Racer DS,DS,2008,rejected
+Starry ? Sky: In Winter,PSP,2011,none
+King Arthur II,PC,2011,none
+Nekketsu Kouha Kunio-Kun SP: Rantou Kyousoukyoku,3DS,2013,none
+3DS Classic Collection,3DS,2016,none
+The Legend of Korra (3DS),3DS,2014,none
+Starry ? Sky: In Autumn,PSP,2010,none
+Judge Dredd: Dredd Vs Death,PS2,2003,rejected
+Yuusha Shisu.,PSV,2016,none
+Clover no Kuni no Alice: Wonderful Wonder World,PS2,2010,none
+Road Trip: The Arcade Edition,GC,2002,rejected
+Juusanshi Engi Engetsu Sangokuden 2,PSP,2014,none
+Ano Hi Mita Hana no Namae o Bokutachi wa Mada Shiranai,PSP,2012,none
+Disney's Magical Quest 3 Starring Mickey and Donald,GBA,2003,rejected
+Carnage Heart EXA,PSP,2010,rejected
+Serious Sam HD: Gold Edition,X360,2011,none
+Castlevania: Lords of Shadow - Reverie,X360,2011,none
+Titanic Mystery,Wii,2010,rejected
+Ikki Tousen: Shining Dragon,PS2,2007,rejected
+ScrapLand,XB,2005,none
+Summon Night: Swordcraft Story,GBA,2003,rejected
+Casper's Scare School: Classroom Capers,DS,2008,rejected
+Kannou Mukashi Banashi Portable,PSP,2012,fuzzy
+Fallout Trilogy,PC,2004,rejected
+The Idolmaster: Gravure For You! Vol.9,PS3,2012,fuzzy
+Canimal Triple,PSV,2014,none
+Guess the Logos,XB,2004,none
+Detective Jinguuji Saburo: Ronde Revenge,3DS,2012,none
+F1 2016 (Codemasters),PC,2016,none
+Dungeons & Dragons: Shadow over Mystara,PS3,2013,none
+The Awakened Fate Ultimatum,PS3,2014,none
+Rinne no Lagrange: Kamogawa Days,PS3,2012,none
+TOCA Race Driver 3,PC,2006,none
+Saki: Achiga-Hen Portable,PSP,2013,none
+Super Bowling,N64,1999,rejected
+Joker no Kuni no Alice: Wonderful Wonder World,PSP,2011,none
+The Legend of Heroes: Trails in the Sky Second Chapter,PS3,2013,none
+Worms,X360,2007,none
+Dark Tales: Edgar Allan Poe's The Premature Burial,PC,2012,rejected
+Steins;Gate: Hiyoku Renri no Darling,PS3,2012,none
+Black Rose Valkyrie,PS4,2016,none
+"Transformers: Revenge of the Fallen (XBox 360, PS3, & PC Versions)",PC,2009,none
+Tom Clancy's Splinter Cell Classic Trilogy HD,PS3,2011,none
+Devil Survivor: Over Clock,3DS,2015,none
+Azada,3DS,2012,rejected
+Meiji Toukyou Renka,PSP,2013,fuzzy
+Soukoku no Kusabi: Hiiro no Kakera 3 - Ashita e no Tobira,PSP,2012,fuzzy
+Puzzle Star Sweep,PS,1997,rejected
+Ginga Fukei Densetsu: Sapphire,TG16,1995,none
+Poyo Poyo Kansatsu Nikki,3DS,2012,none
+New Atelier Rorona: Hajimari no Monogatari,3DS,2015,fuzzy
+Starry ? Sky: After Summer,PSP,2013,none
+The King of Fighters Collection: The Orochi Saga (JP sales),PS2,2006,rejected
+PachiPara 3D: Ooumi Monogatari 2 - Pachi Pro Fuuunroku Hana,3DS,2012,none
+Clover no Kuni no Alice: Wonderful Wonder World,PSP,2011,none
+Ultraman Star Chronicles,PSP,2013,none
+Judge Dredd: Dredd Vs Death,XB,2003,rejected
+LifeSigns: Surgical Unit,DS,2005,rejected
+Psychedelica of the Black Butterfly,PSV,2015,rejected
+Strongest Tokyo University Shogi DS,DS,1985,none
+Gaku ? Ou: The Royal Seven Stars,PSP,2012,none
+Technic Beat,PS2,2002,rejected
+Coven and Labyrinth of Refrain,PSV,2016,none
+Super Battle For Money Sentouchuu: Kyuukyoku no Shinobu to Battle Player Choujou Kessen!,3DS,2016,none
+Donkey Kong Jungle Beat,Wii,2008,none
+One Piece: Daikaizoku Coliseum,3DS,2016,none
+Demon Gaze 2,PSV,2014,rejected
+Utawarerumono: Futari no Hakuoro,PS3,2016,none
+Battle Worlds: Kronos,PC,2016,rejected
+Banjo-Kazooie,X360,2008,none
+Sangoku Koi Senki: Otome no Heihou!,PS2,2011,none
+The Legend of Heroes: Trails in the Sky Third Chapter,PS3,2013,none
+Road Trip: Shifting Gears,GBA,2002,rejected
+Resident Evil 5 HD,PS4,2016,none
+Psycho-Pass,XOne,2014,none
+Turbo Trainz,Wii,2012,rejected
+Nintendogs and Cats Golden Retriever and New Friends,3DS,2011,fuzzy
+BlazBlue: Calamity Trigger,PC,2010,rejected
+htoL#NiQ: The Firefly Diary,PSV,2014,none
+Rave Master: Special Attack Force!,GBA,2002,rejected
+Adventure Time: The Secret of the Nameless,X360,2014,none
+Dynasty Warriors: Eiketsuden,PS4,2016,none
+Seisou no Amazones,3DS,2013,none
+Starry ? Sky: After Autumn,PSP,2011,none
+Chaos;Head Noah,PSV,2014,none
+Sangoku Koi Senki: Omoide Gaeshi - CS Edition,PSV,2016,none
+Rainbow Islands: Revolution,PSP,2005,rejected
+Fuun Shinsengumi Bakumatsuden Portable,PSP,2009,rejected
+Period Cube: Torikago no Amadeus,PSV,2016,none
+Chaos;Child,PS4,2015,rejected
+The Amazing Spider-Man (DS & Mobile Versions),PSP,2009,none
+Alone in the Dark,PC,2008,rejected
+SoniPro,3DS,2014,fuzzy
+Goat Simulator,XOne,2016,none
+Bullet Soul: Tama Tamashii,X360,2011,none
+"Horse Life 4: My Horse, My Friend, My Champion",3DS,2015,none
+Case Closed: One Truth Prevails,Wii,2007,rejected
+"Transformers: War for Cybertron (XBox 360, PS3, & PC Versions)",PC,2010,none
+The Rise of the Argonauts,PC,2008,none
+Teenage Mutant Ninja Turtles,Wii,2007,none
+Hitman (2016),XOne,2016,none
+Mushi Bugyou,3DS,2013,none
+Super Robot Taisen: Original Generation,GBA,2002,rejected
+Fujiko F. Fujio Characters: Great Assembly! Slightly Fantastic Slapstick Party,3DS,2014,rejected
+Resident Evil 4 HD,XOne,2016,none
+Grisaia no Kajitsu: La Fruit de la Grisaia,PSP,2013,none
