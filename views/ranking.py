@@ -14,7 +14,7 @@ from tkinter import ttk
 
 import numpy as np
 
-from views.base import BaseView, normalize
+from views.base import BaseView, HoverTooltip, normalize
 
 CRITERIA = {"reviews": "#1D9E75", "popularity": "#378ADD", "recency": "#BA7517", "genre match": "#7F77DD"}
 
@@ -92,10 +92,19 @@ class RankingView(BaseView):
             return
         left = np.zeros(len(top))
         ylabels = [f"{r['name']}  ({r['platform']}, {int(r['year'])})" for _, r in top.iterrows()]
+        segments, labels = [], []
         for k, c in CRITERIA.items():
             vals = top[f"part_{k}"].to_numpy()
-            ax.barh(range(len(top)), vals, left=left, color=c, label=f"{k} (w={self.weights[k]})", height=.7)
+            bars = ax.barh(range(len(top)), vals, left=left, color=c, label=f"{k} (w={self.weights[k]})", height=.7)
+            for bar, game, total in zip(bars, ylabels, top["score"]):
+                contribution = bar.get_width()
+                if contribution > 0:
+                    segments.append(bar)
+                    labels.append(f"{game}\n{k.capitalize()} contribution: {contribution:.3f}\n"
+                                  f"Total match score: {total:.3f}")
             left += vals
+        if segments:
+            self.tooltip = HoverTooltip(fig, ax, segments, labels)
         for i, (_, r) in enumerate(top.iterrows()):
             ax.text(left[i] + .005, i, f"score {int(r['critic_score'])} · {r['sales']:.2f}M · {r['genre']}",
                     va="center", fontsize=8, color="#555")
@@ -104,5 +113,6 @@ class RankingView(BaseView):
         ax.set_xlabel("Match score (bar segments = how much each criterion contributed)")
         title = "Top 15 hidden gems for you" if self.hidden_gems else "Top 15 games for you"
         ax.set_title(title, loc="left", fontsize=11)
-        ax.legend(loc="lower right", frameon=False, fontsize=8)
+        ax.legend(loc="upper center", bbox_to_anchor=(.5, -.12), ncols=len(CRITERIA),
+                  frameon=False, fontsize=8)
         ax.spines[["top", "right"]].set_visible(False)
