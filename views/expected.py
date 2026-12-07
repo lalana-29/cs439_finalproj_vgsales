@@ -5,9 +5,7 @@ Above the line = beat expectations, below = missed.
 Right: biggest surprises. Bottom: click a game to see how its prediction was built.
 
 TODO:
-  - group by genre / platform (only game + publisher so far)
   - move model fitting offline (analysis/model.py) once the real merge exists
-  - per-genre model fit check
 """
 import tkinter as tk
 from tkinter import ttk
@@ -35,7 +33,7 @@ class ExpectedView(BaseView):
     def build_controls(self, frame):
         ttk.Label(frame, text="Group by:").pack(side=tk.LEFT, padx=4)
         self.gb = tk.StringVar(value=self.group_by)
-        for v in ["game", "publisher"]:
+        for v in ["game", "publisher", "platform", "genre"]:
             ttk.Radiobutton(frame, text=v.capitalize(), value=v, variable=self.gb, command=self._set).pack(side=tk.LEFT)
         ttk.Label(frame, text="   Surprises:").pack(side=tk.LEFT)
         self.dir = tk.StringVar(value=self.direction)
@@ -69,10 +67,20 @@ class ExpectedView(BaseView):
         if self.group_by == "game":
             pts = fit.assign(label=fit["name"] + " (" + fit["platform"] + ")")
         else:
-            pts = fit.groupby("publisher").agg(sales=("sales", "sum"), predicted=("predicted", "sum"),
-                                               n=("sales", "size")).reset_index()
+            col = self.group_by
+            pts = fit.groupby(col).agg(sales=("sales", "sum"), predicted=("predicted", "sum"),
+                                              n=("sales", "size")).reset_index()
             pts = pts[pts["n"] >= 5]
-            pts["label"] = pts["publisher"] + " (" + pts["n"].astype(str) + " games)"
+            pts["label"] = pts[col] + " (" + pts["n"].astype(str) + " games)"
+
+        if pts.empty:
+            ax.text(.5, .5, f"No {self.group_by} has 5+ games with review scores\n"
+                            "under these filters. Try widening them.",
+                    ha="center", va="center", transform=ax.transAxes)
+            side.axis("off")
+            bottom.axis("off")
+            return
+
         pts["ratio"] = np.log(pts["sales"] / pts["predicted"])
         colors = np.where(pts["ratio"] > .5, OVER, np.where(pts["ratio"] < -.5, UNDER, NEUTRAL))
 
