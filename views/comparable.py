@@ -127,6 +127,10 @@ class ComparableView(BaseView):
 
         # lifecycle context for the chosen platform
         meta = PLATFORMS[p["platform"]]
+        if meta["launch"] is None:              # PC has no lifecycle
+            life_ax.axis("off")
+            life_ax.text(0, .5, f"{p['platform']} has no launch date,\nso there's no lifecycle to show.", fontsize=9)
+            return
         g = df.groupby(["platform", "years_since_launch"])["sales"].agg(["mean", "count"]).reset_index()
         g = g[g["count"] >= 3]
         avg_all = g.groupby("years_since_launch")["mean"].median()

@@ -63,8 +63,6 @@ class App(tk.Tk):
         ttk.Button(p, text="Reset", command=self.reset_filters).pack(fill=tk.X)
         self.status = ttk.Label(p, text="", foreground="#555", wraplength=190)
         self.status.pack(anchor="w", pady=10)
-        ttk.Label(p, text="⚠ Using FAKE data until the real merge is done",
-                  foreground="#A32D2D", wraplength=190).pack(side=tk.BOTTOM, anchor="w")
 
     def _listbox(self, parent, label, items, height):
         ttk.Label(parent, text=label).pack(anchor="w")

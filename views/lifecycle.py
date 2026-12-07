@@ -190,6 +190,9 @@ class PointHover:
         self.annot.set_visible(False)
         self.cid = fig.canvas.mpl_connect("motion_notify_event", self._hover)
 
+    def disconnect(self):
+        self.fig.canvas.mpl_disconnect(self.cid)
+
     def _hover(self, event):
         if event.inaxes is self.ax:
             screen = self.ax.transData.transform(self.points)
