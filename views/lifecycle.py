@@ -18,9 +18,6 @@ Data notes:
   - PSP and PS Vita launched in Japan about a year before North America, so a few games are
     dated before the NA launch year. Those are counted in the launch year.
 
-TODO:
-  - brush a years-since-launch range to filter the other tabs
-  - "front-loaded vs long-tail" metric to sort/color consoles
 """
 import tkinter as tk
 from tkinter import ttk

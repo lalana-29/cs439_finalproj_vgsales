@@ -13,10 +13,6 @@ Everything for this view lives inside the figure; it adds nothing to the control
           hidden-gems filter) so the ranking matches its name. Edit them in PRESETS.
   Bottom  Filters strip: hidden-gems toggle and genre chips; click a chip to add/remove a favorite.
 
-TODO:
-  - "hidden gems" should use the expected-vs-actual model residual instead of the simple rule below
-  - platform library comparison (pick 2-3 consoles, compare on the user's weights)
-  - click a bar -> select that game in the similarity map
 """
 import numpy as np
 import pandas as pd

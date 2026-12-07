@@ -4,8 +4,8 @@ Scatter: predicted sales (x) vs actual sales (y), log-log. Dashed line = sold ex
 Above the line = beat expectations, below = missed.
 Right: biggest surprises. Bottom: click a game to see how its prediction was built.
 
-TODO:
-  - move model fitting offline (analysis/model.py) once the real merge exists
+The model is fit ONCE on all games (per sales region) and cached, then the filters just pick
+which games to show. So a game's prediction stays the same no matter what's filtered.
 """
 import tkinter as tk
 from tkinter import ttk
@@ -29,6 +29,7 @@ class ExpectedView(BaseView):
         self.direction = "over"
         self.selected = None
         self._fit = None
+        self._fits = {}              # sales region -> (fit, r2), filled the first time it's needed
 
     def build_controls(self, frame):
         ttk.Label(frame, text="Group by:").pack(side=tk.LEFT, padx=4)
@@ -54,8 +55,17 @@ class ExpectedView(BaseView):
         self.selected = dist.idxmin()
         self.redraw()
 
+    def full_fit(self):
+        """Fit the model on ALL games for the current sales region, once, and reuse it."""
+        region = self.state.region
+        if region not in self._fits:
+            all_games = self.games.assign(sales=self.games[self.state.sales_col])
+            self._fits[region] = fit_expected_sales(all_games)
+        return self._fits[region]
+
     def plot(self, fig, df):
-        fit, r2 = fit_expected_sales(df)
+        full, r2 = self.full_fit()
+        fit = full[full.index.isin(df.index)]   # only the games that pass the filters
         self._fit = fit
         gs = fig.add_gridspec(2, 2, width_ratios=[1.6, 1], height_ratios=[2.2, 1])
         ax, side, bottom = fig.add_subplot(gs[0, 0]), fig.add_subplot(gs[0, 1]), fig.add_subplot(gs[1, :])
@@ -93,7 +103,7 @@ class ExpectedView(BaseView):
         ax.set_xscale("log"); ax.set_yscale("log")
         ax.set_xlabel("Predicted sales (M)"); ax.set_ylabel(f"Actual {self.state.region} sales (M)")
         coverage = df["critic_score"].notna().mean()
-        ax.set_title(f"Expected vs actual  ·  R² = {r2:.2f}  ·  {len(fit)} games with scores "
+        ax.set_title(f"Expected vs actual  ·  model R² = {r2:.2f}  ·  {len(fit)} games with scores "
                      f"({coverage:.0%} of filtered games)", loc="left", fontsize=10)
         ax.text(.03, .95, "beat expectations", color=OVER, transform=ax.transAxes, fontsize=9, va="top")
         ax.text(.97, .05, "missed expectations", color=UNDER, transform=ax.transAxes, fontsize=9, ha="right")

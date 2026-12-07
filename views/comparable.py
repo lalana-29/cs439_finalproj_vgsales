@@ -8,10 +8,6 @@ Matching rule (placeholder): same genre + same platform, release month within ±
 review score within ±8 if set. If fewer than MIN_MATCHES games match, the rule is relaxed
 step by step and the panel says which rule was used.
 
-TODO:
-  - let the user pick which criteria must match
-  - compare two plans side by side
-  - regional breakdown of the comparables (NA vs EU vs JP)
 """
 import tkinter as tk
 from tkinter import ttk
