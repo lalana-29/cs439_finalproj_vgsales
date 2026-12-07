@@ -23,7 +23,7 @@ import pandas as pd
 from matplotlib.offsetbox import AnnotationBbox, DrawingArea, HPacker, TextArea, VPacker
 from matplotlib.patches import FancyBboxPatch, Patch, Rectangle
 
-from views.base import BaseView, normalize
+from views.base import BaseView, HoverTooltip, normalize
 
 CRITERIA = {"reviews": "#1D9E75", "popularity": "#378ADD", "recency": "#BA7517", "genre match": "#7F77DD"}
 DEFAULT_WEIGHTS = [5, 3, 2, 4]          # relative; converted to shares of 100 at start
@@ -826,3 +826,4 @@ class RankingView(BaseView):
         self._tip.box_alignment = (1 if right_half else 0, 1 if upper_half else 0)
         self._tip.set_visible(True)
         self.fig.canvas.draw_idle()
+        

@@ -5,6 +5,7 @@ Each view separates two things so it can run with or without the GUI:
   - plot(fig, df):         pure matplotlib drawing (also used by snapshot.py)
 """
 import numpy as np
+from matplotlib.collections import PathCollection
 
 
 class BaseView:
@@ -27,9 +28,9 @@ class BaseView:
 
 
 class HoverTooltip:
-    """Small hover tooltip for a scatter (PathCollection) or a list of Line2D artists.
+    """Small hover tooltip for a scatter or a list of individual artists.
 
-    labels: list of strings, one per point (scatter) or per line.
+    labels: list of strings, one per point (scatter) or per artist.
     """
 
     def __init__(self, fig, ax, artists, labels):
@@ -38,25 +39,39 @@ class HoverTooltip:
         self.annot = ax.annotate("", xy=(0, 0), xytext=(10, 10), textcoords="offset points",
                                  fontsize=9, bbox=dict(boxstyle="round", fc="white", ec="#888", alpha=.95),
                                  zorder=100)
+        self.annot.set_in_layout(False)
         self.annot.set_visible(False)
         self.cid = fig.canvas.mpl_connect("motion_notify_event", self._hover)
+        self.leave_cid = fig.canvas.mpl_connect("figure_leave_event", self._hide)
+
+    def disconnect(self):
+        self.fig.canvas.mpl_disconnect(self.cid)
+        self.fig.canvas.mpl_disconnect(self.leave_cid)
 
     def _hover(self, event):
         if event.inaxes is not self.ax:
+            self._hide(event)
             return
         for idx, art in enumerate(self.artists):
             hit, info = art.contains(event)
             if hit:
-                if len(self.artists) == 1:          # scatter: index of the point
+                if isinstance(art, PathCollection):
                     i = info["ind"][0]
                     self.annot.xy = art.get_offsets()[i]
                     self.annot.set_text(self.labels[i])
-                else:                               # lines: index of the line
+                else:
                     self.annot.xy = (event.xdata, event.ydata)
                     self.annot.set_text(self.labels[idx])
+                _, anchor_y = self.ax.transData.transform(self.annot.xy)
+                near_top = anchor_y > self.ax.bbox.ymax - .15 * self.ax.bbox.height
+                self.annot.set_position((10, -10 if near_top else 10))
+                self.annot.set_verticalalignment("top" if near_top else "bottom")
                 self.annot.set_visible(True)
                 self.fig.canvas.draw_idle()
                 return
+        self._hide(event)
+
+    def _hide(self, _event):
         if self.annot.get_visible():
             self.annot.set_visible(False)
             self.fig.canvas.draw_idle()
@@ -64,5 +79,7 @@ class HoverTooltip:
 
 def normalize(s):
     """Scale a series to 0..1 (constant series -> 0.5)."""
+    if len(s) == 0:
+        return s
     lo, hi = np.nanmin(s), np.nanmax(s)
     return (s - lo) / (hi - lo) if hi > lo else s * 0 + 0.5
