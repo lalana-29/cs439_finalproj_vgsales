@@ -17,6 +17,7 @@ from views.expected import ExpectedView
 from views.lifecycle import LifecycleView
 from views.ranking import RankingView
 from views.similarity import SimilarityView
+from views.lifecycle import DATA_LAST_FULL_YEAR
 
 VIEW_CLASSES = [RankingView, SimilarityView, ComparableView, LifecycleView, ExpectedView]
 
@@ -27,7 +28,8 @@ class App(tk.Tk):
         self.title("Video game sales explorer")
         self.geometry("1400x850")
         self.games = load_games()
-        self.state = FilterState(year_min=int(self.games["year"].min()), year_max=int(self.games["year"].max()))
+        self.state = FilterState(year_min=int(self.games["year"].min()),
+                                 year_max=DATA_LAST_FULL_YEAR)
         self.state.subscribe(self.on_filters_changed)
 
         self._build_filter_panel()
@@ -90,6 +92,7 @@ class App(tk.Tk):
         self.ymin.set(int(self.games["year"].min())); self.ymax.set(int(self.games["year"].max()))
         self.region.set("Global")
         self.apply_filters()
+        self.ymax.set(DATA_LAST_FULL_YEAR)
 
     # ---------- tabs ----------
     def _add_tab(self, view):
