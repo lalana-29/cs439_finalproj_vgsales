@@ -110,7 +110,7 @@ class App(tk.Tk):
     def redraw(self, tab):
         view, fig = tab["view"], tab["fig"]
         if getattr(view, "tooltip", None):
-            fig.canvas.mpl_disconnect(view.tooltip.cid)
+            view.tooltip.disconnect()
             view.tooltip = None
         fig.clear()
         df = self.state.apply(self.games)
