@@ -56,7 +56,9 @@ class App(tk.Tk):
         self.region = tk.StringVar(value=self.state.region)
         ttk.Combobox(p, textvariable=self.region, values=list(REGIONS), state="readonly", width=16).pack(anchor="w", pady=(0, 8))
 
-        self.plat_list = self._listbox(p, "Platforms (none = all)", list(PLATFORMS), 8)
+        present = set(self.games["platform"])
+        self.plat_list = self._listbox(p, "Platforms (none = all)",
+                                       [q for q in PLATFORMS if q in present], 8)
         self.genre_list = self._listbox(p, "Genres (none = all)", sorted(self.games["genre"].unique()), 8)
 
         ttk.Button(p, text="Apply filters", command=self.apply_filters).pack(fill=tk.X, pady=(8, 2))
