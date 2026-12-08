@@ -133,7 +133,7 @@ class SimilarityView(BaseView):
         ax, side = fig.add_subplot(gs[0]), fig.add_subplot(gs[2])
         shown = self.games.loc[df.index]
         self._shown = shown
-        sizes = 4 + 30 * np.sqrt(shown["global_sales"].clip(upper=8))
+        sizes = 4 + 30 * np.sqrt(df["sales"].clip(upper=8).to_numpy())  # selected region's sales
         colors = [self.genre_color[g] for g in shown["genre"]]
         sc = ax.scatter(shown["map_x"], shown["map_y"], s=sizes, c=colors, alpha=.45, lw=0)
         labels = [f"{r.name_}\n{r.platform} {int(r.year)} · {r.genre}" for r in
