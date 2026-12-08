@@ -19,7 +19,7 @@ from views.ranking import RankingView
 from views.similarity import SimilarityView
 from views.lifecycle import DATA_LAST_FULL_YEAR
 
-VIEW_CLASSES = [RankingView, SimilarityView, ComparableView, LifecycleView, ExpectedView]
+VIEW_CLASSES = [RankingView, SimilarityView, LifecycleView, ExpectedView]
 
 
 class App(tk.Tk):
