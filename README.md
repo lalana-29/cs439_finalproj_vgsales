@@ -1,74 +1,82 @@
-# Video game sales explorer (work in progress)
+# Video Game Sales Explorer
 
-Python + matplotlib desktop app (Tkinter window). One tab per view, shared filters on the left.
+CS 43900 final project (Fall 2026): an interactive desktop app for exploring about 16,000 video game releases, combining regional sales figures with critic scores. It is built around two users:
+
+- **Players:** what should I play next, and which well-reviewed games did most people overlook?
+- **Studios and publishers:** how did comparable past games sell, and where in a console's life is a release likely to do well?
+
+Built with Python, Tkinter (window, tabs, controls) and matplotlib (charts). A filter panel on the left (years, platforms, genres, sales region) applies to every tab.
+
+**Team:** Alex Davison, Riadh Alhumaidan, Austin Rawlins, William Ruan, Tommy Caragol
+
+## Requirements
+
+- Python 3.10 or newer
+- Tkinter (included with most Python installs; on Linux: `sudo apt install python3-tk`)
+- The packages in `requirements.txt`: matplotlib, NumPy, pandas, scikit-learn
 
 ## Run it
 
+From the project folder:
+
 ```bash
 pip install -r requirements.txt
-python data/generate_fake_data.py   # creates data/games.csv (skip once the real merge exists)
-python app.py                        # opens the app
-python snapshot.py                   # optional: saves a PNG of every view to screenshots/
+python app.py
 ```
 
-Tkinter ships with most Python installs. On Linux you may need `sudo apt install python3-tk`.
+On Windows, if `pip` is not recognized, use `python -m pip install -r requirements.txt`.
 
-## Layout
+The first launch takes about a minute while the similarity map layout is computed. It is saved to `data/similarity_layout.npz`, so later launches are fast.
+
+Optional: `python snapshot.py` saves an image of every view to `screenshots/` without opening the window.
+
+## Views
+
+| Tab | For | What it does |
+|---|---|---|
+| Weighted ranking | Players | Drag weights for reviews, popularity, recency and favorite genres (or pick a preset) and the top 15 games re-rank live, with each score broken down per criterion |
+| Similarity map | Players | Games placed by similarity (t-SNE); click or search a game to see its 8 nearest neighbors |
+| Comparable games | Studios | Describe a planned game and see how similar past games actually sold, as a range of outcomes |
+| Console lifecycle | Studios | Sales per console over time; toggle between calendar years and years since launch; click a line to highlight it, hover for each year's top games |
+| Expected vs actual | Both | A regression predicts sales from critic score, genre, platform and release month; shows which games and publishers beat or missed expectations |
+
+## Project layout
 
 ```
 app.py                 main window: filter panel + tabs
 state.py               shared filters (years, platforms, genres, sales region)
-snapshot.py            render every view to PNG without the GUI
+snapshot.py            saves a PNG of every view without opening the window
 data/
-  merge_datasets.py       merges data from the two used kaggle datasets
-  loader.py               loads data/games.csv, adds derived columns
+  games.csv               merged dataset the app reads
+  merge_datasets.py       builds games.csv from the two Kaggle datasets
+  loader.py               loads games.csv and adds derived columns
   platforms.py            console launch years, successors, maker colors
 analysis/
-  model.py                expected-vs-actual regression (placeholder)
+  model.py                expected-vs-actual regression model
 views/
-  base.py                 BaseView + hover tooltip helper
-  ranking.py              players: weighted ranking + hidden gems          (Austin)
-  similarity.py           players: similar-games map + neighbors          (William)
-  comparable.py           studios: comparable-games explorer              (Tommy)
-  lifecycle.py            console lifecycle, calendar <-> aligned animation (Riadh)
-  expected.py             expected vs actual sales                        (Alex)
+  base.py                 shared base class for every tab + hover tooltip helper
+  ranking.py              weighted ranking
+  similarity.py           similarity map
+  comparable.py           comparable-games explorer
+  lifecycle.py            console lifecycle
+  expected.py             expected vs actual
 ```
 
-Every view has two parts: `build_controls(frame)` (Tk widgets for that tab) and
-`plot(fig, df)` (pure matplotlib). `df` is already filtered by the shared filters and has a
-`sales` column for the selected region. Call `self.redraw()` after changing a setting.
+## Data
 
-## Data format
+`data/games.csv` (about 8 MB) is included, so no download is needed to run the app.
 
-The merge script writes `data/games.csv` with these columns:
+It merges two public Kaggle datasets, both originally scraped from VGChartz:
 
-`name, platform, year, genre, publisher, developer, na_sales, eu_sales, jp_sales,
-other_sales, global_sales, critic_score (blank if no match), release_date (YYYY-MM-DD)`
+- Video Game Sales by anandshaw2001: https://www.kaggle.com/datasets/anandshaw2001/video-game-sales (sales by region, used as the source of truth for sales)
+- VGChartz by gsimonx37: https://www.kaggle.com/datasets/gsimonx37/vgchartz (critic scores, release dates, developers)
 
-Platform codes must match the keys in `data/platforms.py` (PS2, X360, Wii, …). Other platforms are
-dropped for now.
+To rebuild `games.csv` from the original files:
 
-## Status
+```bash
+python data/merge_datasets.py path/to/vgsales.csv path/to/vgchartz.csv
+```
 
-**Working (basic versions)**
-- Shared filters (years, platforms, genres, region) applied to every tab
-- Zoom/pan toolbar and hover tooltips on all charts
-- Ranking: weight sliders, favorite genres, contribution-per-criterion bars, "hidden gems" toggle
-- Similarity map: genre clusters, search or click a game to see its 8 nearest neighbors
-- Comparables: describe a planned game, see the sales spread of similar games, relaxed matching
-  when too few match, lifecycle context panel
-- Lifecycle: per-game or total sales, animated switch between calendar and launch-aligned layout,
-  successor-launch markers
-- Expected vs actual: regression model, scatter, biggest surprises, per-game factor breakdown,
-  group by publisher
-- Data merge (real `games.csv`), match-rate report
+The script prints a match report and writes games it could not match to `data/unmatched_games.csv`.
 
-**Still to do** (also listed at the top of each view file)
-- Decide on PC/older consoles
-- Move model fitting offline; check fit per genre; hidden gems should use model residuals
-- Similarity map: real 2D layout (t-SNE/UMAP), better features (developer, franchise)
-- Linking between tabs (click a game anywhere → selected everywhere)
-- Lifecycle: top-game dots, brush a lifecycle range to filter, front-loaded vs long-tail metric
-- Comparables: choose which criteria must match, compare two plans, regional breakdown
-- Expected vs actual: group by genre/platform
-- Platform library comparison for players
+**Data limits:** coverage is complete only through 2015 (2016 is partial), so the app defaults to years up to 2015. Only about a quarter of games have a critic score.
