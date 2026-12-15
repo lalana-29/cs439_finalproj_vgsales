@@ -1,82 +1,70 @@
-# Video Game Sales Explorer
+# Video game sales explorer
 
-CS 43900 final project (Fall 2026): an interactive desktop app for exploring about 16,000 video game releases, combining regional sales figures with critic scores. It is built around two users:
+CS 43900 final project. Python + matplotlib desktop app (Tkinter window) for digging through ~16k video game releases: sales by region plus critic scores. One tab per view, shared filters on the left.
 
-- **Players:** what should I play next, and which well-reviewed games did most people overlook?
-- **Studios and publishers:** how did comparable past games sell, and where in a console's life is a release likely to do well?
+Built for two kinds of people: players figuring out what to play next, and studios figuring out what to make and when to release it.
 
-Built with Python, Tkinter (window, tabs, controls) and matplotlib (charts). A filter panel on the left (years, platforms, genres, sales region) applies to every tab.
-
-**Team:** Alex Davison, Riadh Alhumaidan, Austin Rawlins, William Ruan, Tommy Caragol
-
-## Requirements
-
-- Python 3.10 or newer
-- Tkinter (included with most Python installs; on Linux: `sudo apt install python3-tk`)
-- The packages in `requirements.txt`: matplotlib, NumPy, pandas, scikit-learn
+By Alex Davison, Riadh Alhumaidan, Austin Rawlins, William Ruan and Tommy Caragol.
 
 ## Run it
 
-From the project folder:
-
 ```bash
 pip install -r requirements.txt
-python app.py
+python app.py                        # opens the app
+python snapshot.py                   # optional: saves a PNG of every view to screenshots/
 ```
 
-On Windows, if `pip` is not recognized, use `python -m pip install -r requirements.txt`.
+Needs Python 3.10+. Tkinter ships with most Python installs; on Linux you may need `sudo apt install python3-tk`.
+On Windows, if `pip` isn't recognized, try `python -m pip install -r requirements.txt`.
 
-The first launch takes about a minute while the similarity map layout is computed. It is saved to `data/similarity_layout.npz`, so later launches are fast.
+First launch takes about a minute because the similarity map gets computed. It's saved to `data/similarity_layout.npz`, so after that it's fast.
 
-Optional: `python snapshot.py` saves an image of every view to `screenshots/` without opening the window.
+## The tabs
 
-## Views
+- **Ranking** (players): drag the weights for reviews, popularity, recency and favorite genres, or pick a preset, and the top 15 re-ranks live. Each game's bar shows why it ranks where it does.
+- **Similarity map** (players): similar games sit close together. Click or search a game to get its 8 nearest neighbors.
+- **Comparable games** (studios): describe a game you're planning and see how similar past games actually sold, as a range instead of one average.
+- **Console lifecycle** (studios): sales per console over time. Toggle between calendar years and years since launch, click a line to highlight it, hover a point for that year's top games.
+- **Expected vs actual** (both): a regression predicts sales from critic score, genre, platform and release month. The fun part is which games and publishers beat or missed it.
 
-| Tab | For | What it does |
-|---|---|---|
-| Weighted ranking | Players | Drag weights for reviews, popularity, recency and favorite genres (or pick a preset) and the top 15 games re-rank live, with each score broken down per criterion |
-| Similarity map | Players | Games placed by similarity (t-SNE); click or search a game to see its 8 nearest neighbors |
-| Comparable games | Studios | Describe a planned game and see how similar past games actually sold, as a range of outcomes |
-| Console lifecycle | Studios | Sales per console over time; toggle between calendar years and years since launch; click a line to highlight it, hover for each year's top games |
-| Expected vs actual | Both | A regression predicts sales from critic score, genre, platform and release month; shows which games and publishers beat or missed expectations |
-
-## Project layout
+## Layout
 
 ```
 app.py                 main window: filter panel + tabs
 state.py               shared filters (years, platforms, genres, sales region)
-snapshot.py            saves a PNG of every view without opening the window
+snapshot.py            render every view to PNG without the GUI
 data/
-  games.csv               merged dataset the app reads
-  merge_datasets.py       builds games.csv from the two Kaggle datasets
-  loader.py               loads games.csv and adds derived columns
+  games.csv               the merged dataset the app reads
+  merge_datasets.py       merges the two Kaggle datasets into games.csv
+  loader.py               loads games.csv, adds derived columns
   platforms.py            console launch years, successors, maker colors
 analysis/
-  model.py                expected-vs-actual regression model
+  model.py                expected-vs-actual regression
 views/
-  base.py                 shared base class for every tab + hover tooltip helper
+  base.py                 BaseView + hover tooltip helper
   ranking.py              weighted ranking
-  similarity.py           similarity map
+  similarity.py           similar-games map + neighbors
   comparable.py           comparable-games explorer
   lifecycle.py            console lifecycle
-  expected.py             expected vs actual
+  expected.py             expected vs actual sales
 ```
+
+Every view has two parts: `build_controls(frame)` (Tk widgets for that tab) and `plot(fig, df)` (pure matplotlib). `df` is already filtered by the shared filters.
 
 ## Data
 
-`data/games.csv` (about 8 MB) is included, so no download is needed to run the app.
+`data/games.csv` is already in the repo (~8 MB), so you don't need to download anything to run the app.
 
-It merges two public Kaggle datasets, both originally scraped from VGChartz:
+It's a merge of two Kaggle datasets, both scraped from VGChartz:
+- [Video Game Sales](https://www.kaggle.com/datasets/anandshaw2001/video-game-sales) (anandshaw2001): sales by region. We trust these numbers.
+- [VGChartz](https://www.kaggle.com/datasets/gsimonx37/vgchartz) (gsimonx37): we only take critic scores, release dates and developers from this one.
 
-- Video Game Sales by anandshaw2001: https://www.kaggle.com/datasets/anandshaw2001/video-game-sales (sales by region, used as the source of truth for sales)
-- VGChartz by gsimonx37: https://www.kaggle.com/datasets/gsimonx37/vgchartz (critic scores, release dates, developers)
-
-To rebuild `games.csv` from the original files:
+To rebuild it yourself:
 
 ```bash
 python data/merge_datasets.py path/to/vgsales.csv path/to/vgchartz.csv
 ```
 
-The script prints a match report and writes games it could not match to `data/unmatched_games.csv`.
+It prints a match report and dumps anything it couldn't match into `data/unmatched_games.csv`.
 
-**Data limits:** coverage is complete only through 2015 (2016 is partial), so the app defaults to years up to 2015. Only about a quarter of games have a critic score.
+Heads up: the data is only complete through 2015 (2016 is partial), so the app stops there by default. Only about a quarter of games have a critic score.
